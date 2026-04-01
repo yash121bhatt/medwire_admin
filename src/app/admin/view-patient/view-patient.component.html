@@ -1,0 +1,92 @@
+<section class="content">
+    <div class="content-block">
+      <div class="block-header">
+        <!-- breadcrumb -->
+        <app-breadcrumb [title]="'Patient Detail'" [items]="[]" [active_item]="'Patient Detail'"></app-breadcrumb>
+      </div>
+      <!-- Your content goes here  -->
+      <div class="row clearfix">
+        <div class="col-lg-4 col-md-12">
+          <div class="card">
+            <div class="m-b-20">
+              <div class="contact-grid">
+                <div class="profile-header">
+                  <div class="user-name">{{singledata.first_name}}</div>
+                </div>
+                <!-- <img src="{{singledata.imgName?imageURL+singledata.imgName:'demouser.png'}}" class="user-img" alt=""> -->
+                <img src="{{singledata.imgName?imageURL+singledata.imgName:imageURL+'demouser.png'}}" class="user-img" alt="img">
+                
+                <div class="patientInfo p-4">
+                  <small class="text-muted">Email address: </small>
+                  <p>{{singledata.email}}</p>
+                  <hr class="lineDevide">
+                  <small class="text-muted">Mobile: </small>
+                  <p>{{singledata.mobile}}</p>
+                  <hr class="lineDevide">
+                  <small class="text-muted">Date of Birth: </small>
+                  <p>{{singledata.date_of_birth | date}}</p>
+                  <hr class="lineDevide">
+                  <!-- <small class="text-muted">Aadhar Number: </small>
+                  <p>{{singledata.adhar_card}}</p>
+                  <hr class="lineDevide"> -->
+
+                  <!-- <small class="text-muted">Address: </small>
+                  <p>{{singledata.first_name}}</p>
+                  <hr class="lineDevide"> -->
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+        
+        <div class="col-lg-8 col-md-12">
+          <div class="card">
+            <div class="familyInfo">
+              <!-- <h4>Family Member{{userid}}</h4> -->
+              <h4>Family Member</h4>
+            </div>
+            <div class="p-4">
+              <ng-container class="col-lg-12 col-md-12" *ngFor="let user of Users" >
+                  <div class="card mb-3 p-3 pb-0" *ngIf="user.id!=userid">
+                    <div class="media mediaImg">
+                      <!-- <div *ngIf="user.imgName">
+                        <img class="mr-3" src="assets/images/profileImg.jpeg " alt="Generic placeholder image">
+                      </div> -->
+                      <div *ngIf="user.imgName==''">
+                        <!-- <img class="mr-3" src="{{user.img}}" alt="member_profile"> -->
+                        <!-- <img class="mr-3" src="{{user.img?imageURL+user.img:imageURL+'demouser.png'}}" alt="Generic placeholder image"> -->
+                        <img class="mr-3" src="{{imgName?imageURL+imgName:imageURL+'demouser.png'}}" alt="Generic placeholder image">
+                      </div>
+                      <div class="media-body mediaBody">
+                        <h5 class="mt-0">{{user.first_name}}</h5>
+                        <p>{{user.gender}}</p>
+                      </div>
+                    </div>
+                    <div class="row">
+                      <!-- <div class="col-lg-3 col-md-3">
+                        <small class="text-muted">Email </small>
+                        <p>{{user.email??'-'}}</p>
+                      </div> -->
+                      <!-- <div class="col-lg-3 col-md-3">
+                        <small class="text-muted">Aadhar Number </small>
+                        <p>{{user.adhar_card}}</p>
+                      </div> -->
+                      <div class="col-lg-3 col-md-3">
+                        <small class="text-muted">Age </small>
+                        <!-- <p>{{showAge}}</p> -->
+                        <p>{{ageFormate(user.date_of_birth)}}</p>
+                      </div>
+                      <div class="col-lg-3 col-md-3">
+                        <small class="text-muted">Date of Birth </small>
+                        <p>{{user.date_of_birth | date}}</p>
+                      </div>
+                    </div>
+                  </div>
+              </ng-container>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+  

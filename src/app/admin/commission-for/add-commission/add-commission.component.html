@@ -1,0 +1,139 @@
+<section class="content">
+    <div class="content-block">
+       <div class="block-header">
+          <!-- breadcrumb -->
+          <app-breadcrumb [title]="'Dashboard'" [items]="[]" [active_item]="'Add Commission'"></app-breadcrumb>
+       </div>
+       <div class="row clearfix">
+          <div class="col-xl-12 col-lg-12 col-md-6 col-sm-12">
+             <div class="card">
+                <div class="header mx-4">
+                   <h2><strong>Add Commission</strong></h2>
+                </div>
+                <div class="body">
+                   <form class="m-4 mt-0" [formGroup]="addnotificationForm" (ngSubmit)="onSubmit()">
+                   <div class="row">
+                      <div class="col-xl-6 col-lg-6 col-md-6 col-sm-12 mb-3">
+                         <label class="example-margin font-15 fw_mid">Select Commission</label>
+                         <section class="example-section" >
+                            <mat-radio-group formControlName="commission_for" [(ngModel)]="selection" #radioGroup="matRadioGroup">
+                            <mat-radio-button class="example-margin" (click)="changediv('lab')" value="lab" >
+                               For Laboratory
+                            </mat-radio-button>
+                            <mat-radio-button class="example-margin" (click)="changediv('radiology')" value="radiology">
+                                Radiology
+                            </mat-radio-button>
+                            </mat-radio-group>
+                         </section>
+                      </div>
+                      <div class="col-xl-6 col-lg-6 col-md-6 col-sm-12">
+                         <div class="row">
+                            <div class="col-12 mb-3" id="online_visit" [hidden]="!online">
+                                <mat-form-field class="example-full-width " appearance="outline">
+                                  <mat-label> For Laboratory</mat-label>
+                                  
+                                  <mat-select formControlName="first_name" multiple required >
+                                     <mat-option  *ngFor="let item of specificLabRadio let i = index;"  [value]="item.id">
+                                        {{item.first_name}}
+                                     </mat-option>
+                                     <!-- <mat-option [value]="'Will Sten'">
+                                        Metropolis Healthcare Ltd
+                                     </mat-option>
+                                     <mat-option [value]="'Patric Wott'">
+                                        Ashar Clinical Laboratory
+                                     </mat-option>
+                                     <mat-option [value]="'Rose Barn'">
+                                        UDC Satellite Laboratory Pvt Ltd
+                                     </mat-option>
+                                     <mat-option [value]="'Lina Tylor'">
+                                        Dr. Baitules Pathology Laboratories
+                                     </mat-option> -->
+                                  </mat-select>
+                                  <mat-error *ngIf="addnotificationForm.get('first_name').hasError('required')">
+                                     Select Laboratory on Doctor
+                                  </mat-error>
+                               </mat-form-field>
+                            </div>
+                            <div class="col-12 mb-3" id="offline_visit" [hidden]="!offline">
+                               <mat-form-field class="example-full-width " appearance="outline">
+                                  <mat-label>Radiology</mat-label>
+                                  <mat-select formControlName="first_name" multiple required >
+                                     <mat-option  *ngFor="let item of specificLabRadio;let i = index;" [value]="item.id" >
+                                        {{item.first_name}}
+                                     </mat-option>
+                                     <!-- <mat-option [value]="'Will Sten'">
+                                        MBB Radiology
+                                     </mat-option>
+                                     <mat-option [value]="'Patric Wott'">
+                                        Arcadia Radiology
+                                     </mat-option>
+                                     <mat-option [value]="'Rose Barn'">
+                                        New View Radiology
+                                     </mat-option>
+                                     <mat-option [value]="'Lina Tylor'">
+                                        Izonscope Radiology
+                                     </mat-option> -->
+                                  </mat-select>
+                                  <mat-error *ngIf="addnotificationForm.get('first_name').hasError('required')">
+                                     Select Radiology on Doctor
+                                  </mat-error>
+                               </mat-form-field>
+                            </div>
+                            
+                         </div>
+                      </div>
+                      <!-- <div class="col-xl-6 col-lg-6 col-md-6 col-sm-12 mb-3">
+                         <mat-form-field class="example-full-width mb-3" appearance="outline">
+                            <mat-label>Patient Area Pin Code</mat-label>
+                            <input matInput formControlName="pin_code" type="number"  >
+                            <mat-error *ngIf="addnotificationForm.get('pin_code').hasError('required')">
+                               Pin Code is required
+                            </mat-error>
+                            <mat-icon matSuffix>location_on</mat-icon> notification_for: ["", [Validators.required]],
+                         </mat-form-field>
+                      </div> -->
+ 
+                      <div class="col-xl-6 col-lg-6 col-md-6 col-sm-12 mb-3">
+                         <mat-form-field class="example-full-width mb-3" appearance="outline">
+                            <mat-label>Commission Percent</mat-label>
+                            <input matInput formControlName="commission_percent" type="number" required  autocomplete="off" >
+                            <mat-error *ngIf="addnotificationForm.get('commission_percent').hasError('required')">
+                              comission percentage is required
+                            </mat-error>
+                            <mat-icon matSuffix>percent</mat-icon>
+                         </mat-form-field>
+                      </div>
+                   
+                   <!-- <div class="col-xl-6 col-lg-6 col-md-12 col-sm-12 mb-3">
+                      <mat-form-field class="example-full-width mb-3" appearance="outline">
+                         <mat-label>Set Date & Time</mat-label>
+                         <input matInput type="datetime-local" formControlName="timeset" placeholder="Set Time" required>
+                         <mat-error *ngIf="addnotificationForm.get('timeset').hasError('required')">
+                            Date & Time is required
+                         </mat-error>
+                      </mat-form-field>
+                   </div> -->
+                   <!-- <div class="col-12 mb-3">
+                      <mat-form-field class="example-full-width mb-3" appearance="outline">
+                         <mat-label>Description</mat-label>
+                         <textarea matInput formControlName="description" required></textarea>
+                         <mat-error *ngIf="addnotificationForm.get('description').hasError('required')">
+                            Description is required
+                         </mat-error>
+                      </mat-form-field>
+                   </div> -->
+                </div>
+                <div class="row">
+                   <div class="col-xl-12 col-lg-12 col-md-12 col-sm-12 mb-3">
+                      <button class="btn-space"  mat-raised-button
+                         color="primary" [disabled]="!addnotificationForm.valid ">Submit</button>
+                      <button type="button" mat-button [routerLink]="['../commission-list']">Cancel</button>
+                   </div>
+                </div>
+                </form>
+             </div>
+          </div>
+       </div>
+    </div>
+    </div>
+ </section>

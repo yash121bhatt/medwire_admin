@@ -1,0 +1,114 @@
+<section class="content">
+    <div class="content-block">
+        <div class="block-header">
+            <!-- breadcrumb -->
+            <app-breadcrumb [title]="'Dashboard'" [items]="[]" [active_item]="'Operators List'"></app-breadcrumb>
+        </div>
+        <div class="row clearfix">
+            <div class="col-xs-12 col-sm-12 col-md-12 col-lg-12">
+                <div class="card">
+                    <!-- <div class="header">
+                        <h2><strong>Blank</strong> Page</h2>
+                    </div> -->
+                    <div class="body">
+
+                        <div class="body table-responsive">
+                            <div class="tableHeader">
+                                <mat-form-field class="example-full-width formField" appearance="outline">
+                                    <mat-label>Search</mat-label>
+                                    <input matInput (keyup)="applyFilter($event)" autocomplete="off">
+                                </mat-form-field>
+                                <div>
+                                    <button _ngcontent-afr-c369="" mat-raised-button="" color="primary" [routerLink]="['/admin/add-operator']" 
+                                    class="mat-focus-indicator btn-space mat-raised-button mat-button-base mat-primary" ng-reflect-color="primary" ng-reflect-disabled="false">
+                                        <span class="mat-button-wrapper">Add Operator</span>
+                                    </button>
+                                </div>
+                            </div>
+                            <ul class="header-buttons text-end">
+                                <li>
+                                  <button class="me-2 border-0" (click)="exporter.exportTable('xlsx', {fileName:'test', sheet: 'sheet_name'})" matTooltip="Export as xlsx"><img src="assets/images/icon/xlsx.png" alt=""></button>
+                                  <button class=" border-0" (click)="exporter.exportTable('csv')"><img src="assets/images/icon/csv.png" alt="" matTooltip="Export as csv" ></button>
+                                </li>
+                                </ul>
+                            <table mat-table [dataSource]="dataSource3" matTableExporter #exporter="matTableExporter" class="w-100" matSort #empTbSort="matSort">
+                                <!-- No Column -->
+                                <ng-container matColumnDef="no">
+                                    <th mat-header-cell *matHeaderCellDef> S.No. </th>
+                                    <td mat-cell *matCellDef="let element; let i=index;"> {{i+1}} </td>
+                                </ng-container>
+                                <!-- Name Column -->
+                                <ng-container matColumnDef="image_name">
+                                    <th mat-header-cell *matHeaderCellDef mat-sort-header> Image </th>
+                                    <td mat-cell *matCellDef="let element"><img class="imgSize" [src]="element.image_name?imageURL+element.image_name:imageURL+'demouser.png'" />
+                                    </td>
+                                </ng-container>
+                                <ng-container matColumnDef="username">
+                                    <th mat-header-cell *matHeaderCellDef mat-sort-header> Name </th>
+                                    <td mat-cell *matCellDef="let element"> {{element.username}} </td>
+                                </ng-container>
+                                <!-- Gender Column -->
+                                <ng-container matColumnDef="gender">
+                                    <th mat-header-cell *matHeaderCellDef mat-sort-header> Gender </th>
+                                    <td mat-cell *matCellDef="let element"> {{element.gender}} </td>
+                                </ng-container>
+                                <!-- Email Column -->
+                                <ng-container matColumnDef="email">
+                                    <th mat-header-cell *matHeaderCellDef mat-sort-header> Email </th>
+                                    <td mat-cell *matCellDef="let element"> {{element.email}} </td>
+                                </ng-container>
+                                <!-- Mobile Column -->
+                                <ng-container matColumnDef="mobile_no">
+                                    <th mat-header-cell *matHeaderCellDef mat-sort-header> Mobile </th>
+                                    <td mat-cell *matCellDef="let element"> {{element.mobile_no}} </td>
+                                </ng-container>
+                                <!-- Salary Column -->
+                                <ng-container matColumnDef="permission">
+                                    <th mat-header-cell *matHeaderCellDef mat-sort-header> Permission </th>
+                                    <td mat-cell *matCellDef="let element"> <button class="btn  h-auto eyeIcon checkIcon" matTooltip="" [routerLink]="['/admin/operator-permission/'+encryptionData(element.id)]">
+                                        <i class="material-icons">edit</i>
+                                    </button></td>
+                                </ng-container>
+
+                                <ng-container matColumnDef="action">
+                                    <th mat-header-cell *matHeaderCellDef> Action </th>
+                                    <td mat-cell *matCellDef="let element">
+                                        <span>
+                                            <button class="btn tblActnBtn h-auto eyeIcon checkIcon" matTooltip="" [routerLink]="['/admin/edit-operator/'+encryptionData(element.id)]">
+                                                <i class="material-icons">edit</i>
+                                            </button>
+                                            <button class="btn tblActnBtn h-auto eyeIcon cancelIcon"
+                                                (click)='open(editRecord); getdeleteID(element.id)'>
+                                                <i class="material-icons">delete</i>
+                                            </button>
+                                        </span>
+                                    </td>
+                                </ng-container>
+                                <tr mat-header-row *matHeaderRowDef="displayedColumns"></tr>
+                                <tr mat-row *matRowDef="let row; columns: displayedColumns;"></tr>
+                            </table>
+                            <mat-paginator [pageSizeOptions]="[10, 20, 25]" showFirstLastButtons></mat-paginator>
+                        </div> <!-- Add content here -->
+
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Delete Pop -->
+
+    <ng-template #editRecord let-modal>
+        <div class="modal-header">
+            <h4 class="modal-title" id="modal-basic-title">Delete Confirmation</h4>
+            </div>
+            <div class="modal-body">
+            Are You sure you want to delete?
+            </div>
+            <div class="modal-footer">
+            <button type="button" class="btn btn-outline-dark" (click)="modal.close('Save click'); deleteOperator()" >Ok</button>
+            
+            <button type="button" class="btn btn-outline-dark" (click)="modal.dismiss('Cross click')">Cancel</button>
+        </div>
+    </ng-template>
+</section>

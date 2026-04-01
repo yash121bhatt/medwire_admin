@@ -1,0 +1,43 @@
+[
+    {
+        "img" : "assets/images/dashboardImg.jpeg",
+        "name": "Darlene",
+        "email": "darlene@gmail.com",
+        "phone": "+91-8283904811",
+        "dateofbirth": "10/01/1998",
+        "dateofjoining": "20/06/2022"
+    },
+    {   
+        "img" : "assets/images/profileImg.jpeg",
+        "name": "John Doe",
+        "email": "john@gmail.com",
+        "phone": "+91-8283904811",
+        "dateofbirth": "10/01/1998",
+        "dateofjoining": "20/06/2022"
+    },
+    {
+        "img" : "assets/images/list-1.jpeg",
+        "name": "Smith",
+        "email": "smith@gmail.com",
+        "phone": "+91-8283904811",
+        "dateofbirth": "10/01/1998",
+        "dateofjoining": "20/06/2022"
+    },
+    {   
+        "img" : "assets/images/list-2.jpeg",
+        "name": "John Smith",
+        "email": "jsmith@gmail.com",
+        "phone": "+91-8283904811",
+        "dateofbirth": "10/01/1998",
+        "dateofjoining": "20/06/2022"
+    },
+    {   
+        "img" : "assets/images/list-3.jpeg",
+        "name": "Darlene",
+        "email": "darlene@gmail.com",
+        "phone": "+91-8283904811",
+        "dateofbirth": "10/01/1998",
+        "dateofjoining": "20/06/2022"
+    }
+    
+]

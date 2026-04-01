@@ -1,0 +1,57 @@
+<section class="content">
+    <div class="content-block">
+        <div class="block-header">
+            <!-- breadcrumb -->
+            <app-breadcrumb [title]="'Dashboard'" [items]="[]" [active_item]="'Radiologist Report Detail'"></app-breadcrumb>
+        </div>
+        <div class="row">
+            <div class="col-lg-4 col-sm-6">
+                <div class="info-box7 l-bg-card1 order-info-box7">
+                    <div class="info-box7-block">
+                        <h5 class="m-b-15">Today's</h5>
+                        <h2 class="text-end"><i class="fas fa-chart-line float-start"></i><span>{{ToDay}}</span></h2>
+                        <!-- <p class="m-b-0">18% Higher Then Yesterday</p> -->
+                    </div>
+                </div>
+            </div>
+            <div class="col-lg-4 col-sm-6">
+                <div class="info-box7 l-bg-card2 order-info-box7">
+                    <div class="info-box7-block">
+                        <h5 class="m-b-15">Monthly</h5>
+                        <h2 class="text-end"><i class="fas fa-chart-line float-start"></i><span>{{ToMonth}}</span></h2>
+                        <!-- <p class="m-b-0">21% Higher Then Last Month</p> -->
+                    </div>
+                </div>
+            </div>
+            <div class="col-lg-4 col-sm-6">
+                <div class="info-box7 l-bg-card3 order-info-box7">
+                    <div class="info-box7-block">
+                        <h5 class="m-b-15">Yearly</h5>
+                        <h2 class="text-end"><i class="fas fa-chart-line float-start"></i><span>{{ToYear}}</span></h2>
+                        <!-- <p class="m-b-0">37% Higher Then Last Year</p> -->
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="row clearfix">
+            <div class="col-xs-12 col-sm-12 col-md-12 col-lg-12">
+                <div class="card">
+                    <!-- <div class="header">
+                        <h2><strong>Blank</strong> Page</h2>
+                    </div> -->
+                    <ul class="btnsBtn">
+                        <li><button mat-button color="primary" type="button" (click)="todaysData(); ">Today's</button></li>
+                        <li><button mat-button color="secondary" type="button" (click)="monthlyData();">Monthly</button></li>
+                        <li><button mat-button color="warn" type="button" (click)="yearlyData();">Yearly</button></li>
+                      </ul>
+                    <div class="body">
+                        <div style="text-align:center">
+                            <apx-chart [series]="lineChartOptions.series" [chart]="lineChartOptions.chart"
+                              [xaxis]="lineChartOptions.xaxis" [title]="lineChartOptions.title"></apx-chart>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>

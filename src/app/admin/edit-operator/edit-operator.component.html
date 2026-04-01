@@ -1,0 +1,125 @@
+<section class="content">
+    <div class="content-block">
+        <div class="block-header">
+            <!-- breadcrumb -->
+            <app-breadcrumb [title]="'Edit Operator'" [items]="[]" [active_item]="'Edit Operator'"></app-breadcrumb>
+        </div>
+        <div class="row clearfix">
+            <div class="col-xs-12 col-sm-12 col-md-12 col-lg-12">
+                <div class="card">
+                    <!-- <div class="header">
+                        <h2><strong>Blank</strong> Page</h2>
+                    </div> -->
+                    <div class="body">
+
+                        <form [formGroup]="editOperatorForm" (ngSubmit)="onSubmit('authForm.value')"
+                            class="text-center">
+
+                            <div class="row">
+                                <!-- <form class="uploadImage">
+                                        <label for="fileUpload"><mat-icon>upload</mat-icon><br>Upload Image  </label>
+                                        <input type="file" id="fileUpload" formControlName="profile_image"  [ngModel]="operatordata.profile_image"
+                                         (change)="fileChange($event.target.files)">
+                                    </form> -->
+                                <div class="col-md-4 uploadimage-section">
+                                    <div class="group-gap">
+
+                                        <!-- Upload image -->
+                                        <div class="avatar-upload">
+                                            <div class="uploadFile">
+                                                <mat-icon class="uploadIcon">upload</mat-icon>
+                                            </div>
+                                            <div class="avatar-edit">
+                                                <input type='file' formControlName="profile_image" id="imageUpload"
+                                                    [ngModel]="operatordata.profile_image" value="{{profile_image}}"
+                                                    accept=".png, .jpg, .jpeg" #fileInput
+                                                    (change)="fileChange($event.target.files)" />
+
+                                            </div>
+                                            <div class="avatar-preview">
+                                                <div id="imagePreview" [style.backgroundImage]="'url('+ imageURLprofile +')'">
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+
+                                    <!-- Submit Button -->
+                                    <div class="imageBtns">
+                                        <a class="btn btn-outline-secondary submitBtn btn-lg btn-block"
+                                            (click)="fileInput.click()">Upload Image</a>
+                                       
+                                        <a href="{{operatordata.image_name?imageURLprofile+operatordata.image_name:'demouser.png'}}" 
+                                            target="_blank" class="btn btn-outline-secondary submitBtn viewImage btn-lg btn-block"> View Image</a>
+                                      
+                                    </div>
+
+
+                                </div>
+                                <div class="col-md-8 mb-0">
+                                    <div class="row">
+                                        <div class="col-md-6">
+                                            <mat-form-field class="example-full-width" appearance="outline">
+                                                <mat-label>Name</mat-label>
+                                                <input matInput formControlName="first_name"
+                                                    [ngModel]="operatordata.username" required autocomplete="off">
+                                                <mat-error
+                                                    *ngIf="editOperatorForm.get('first_name').hasError('required')">
+                                                    Name is required
+                                                </mat-error>
+                                            </mat-form-field>
+                                        </div>
+                                        <div class="col-md-6">
+                                            <mat-form-field class="example-full-width" appearance="outline">
+                                                <mat-label>Email</mat-label>
+                                                <input matInput type="email" formControlName="email"
+                                                    [ngModel]="operatordata.email" required autocomplete="off">
+                                                <mat-error *ngIf="editOperatorForm.get('email').hasError('required')">
+                                                    Email is required
+                                                </mat-error>
+                                            </mat-form-field>
+                                        </div>
+                                        <div class="col-md-6">
+                                            <mat-form-field class="example-full-width" appearance="outline">
+                                                <mat-label>Mobile Number</mat-label>
+                                                <input matInput type="telephone" formControlName="mobile"
+                                                    [ngModel]="operatordata.mobile_no" required autocomplete="off">
+                                                <mat-error *ngIf="editOperatorForm.get('mobile').hasError('required')">
+                                                    Mobile is required
+                                                </mat-error>
+                                            </mat-form-field>
+                                        </div>
+                                        <div class="col-md-6">
+                                            <mat-form-field class="example-full-width mb-3" appearance="outline">
+                                                <mat-label>Gender</mat-label>
+                                                <mat-select formControlName="gender" required
+                                                    [ngModel]="operatordata.gender">
+                                                    <mat-option [value]="'Male'">
+                                                        Male
+                                                    </mat-option>
+                                                    <mat-option [value]="'Female'">
+                                                        Female
+                                                    </mat-option>
+                                                </mat-select>
+                                                <mat-error *ngIf="editOperatorForm.get('gender').hasError('required')">
+                                                    Gender is required
+                                                </mat-error>
+                                            </mat-form-field>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="saveBtn mb-3">
+                                <button mat-raised-button color="primary" type="submit"
+                                    [disabled]="!editOperatorForm.valid">Update</button>
+                                <button mat-raised-button color="warn" class="msr-2"
+                                    [routerLink]="['/admin/operator-list']">Cancel</button>
+                            </div>
+                        </form>
+
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>

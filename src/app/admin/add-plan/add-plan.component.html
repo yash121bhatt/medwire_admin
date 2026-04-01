@@ -1,0 +1,138 @@
+<section class="content">
+    <div class="content-block">
+        <div class="block-header">
+            <!-- breadcrumb -->
+            <app-breadcrumb [title]="'Dashboard'" [items]="[]" [active_item]="'Add Plan'"></app-breadcrumb>
+        </div>
+        <div class="row clearfix">
+            <div class="col-xs-12 col-sm-12 col-md-12 col-lg-12">
+                <div class="card">
+                    <!-- <div class="header">
+                        <h2><strong>Blank</strong> Page</h2>
+                    </div> -->
+                    <div class="body">
+                        <form [formGroup]="addPlanform" (ngSubmit)="onSubmit('authForm.value')" >
+                                    <div class="row">
+                                        <div class="col-xl-6 col-lg-6 col-md-6 col-sm-12 mb-3">
+                                            <label class="example-margin font-15 fw_mid">Plan For</label>
+                                            <section class="example-section" >
+                                               <mat-radio-group formControlName="plan_for" [(ngModel)]="selection" #radioGroup="matRadioGroup">
+                                               <mat-radio-button class="example-margin" (click)="changediv('online_visit')" value="clinic" >
+                                                  Clinic
+                                               </mat-radio-button>
+                                               <mat-radio-button class="example-margin" (click)="changediv('offline_visit')" value="laboratories">
+                                                Laboratory
+                                               </mat-radio-button>
+                                               <mat-radio-button class="example-margin" (click)="changediv('radioline_visit')" value="radiology">
+                                                Radiology
+                                             </mat-radio-button>
+                                               </mat-radio-group>
+                                            </section>
+                                         </div>
+                                         <div class="col-xl-6 col-lg-6 col-md-6 col-sm-12">
+                                            <div class="row">
+                                               <div class="col-12 mb-3" id="online_visit" [hidden]="!online">
+                                                <label for="">Benefit of plan</label>
+                                                <!-- <label for="" id="online_visit" >Enter Number Of User</label> -->
+                                                  <mat-form-field class="example-full-width " appearance="outline">
+                                                     <mat-label>Enter Number Of Doctor</mat-label>
+                                                     <input matInput formControlName="benefit" type="number" required
+                                                     autocomplete="off">
+                                                     <mat-error
+                                                    *ngIf="addPlanform.get('benefit').hasError('min')">
+                                                    Doctors number is required
+                                                </mat-error>
+                                                  </mat-form-field>
+                                               </div>
+                                               <div class="col-12 mb-3" id="offline_visit" [hidden]="!offline">
+                                                <label for="">Benefit of plan</label>
+                                                  <mat-form-field class="example-full-width " appearance="outline">
+                                                     <mat-label>Enter Number Of Report
+                                                    </mat-label>
+                                                    <input matInput formControlName="benefit" type="number" required
+                                                    autocomplete="off">
+                                                    <mat-error
+                                                   *ngIf="addPlanform.get('benefit').hasError('min')">
+                                                   Laboratory Reports number is required
+                                               </mat-error>
+                                                  
+                                                  </mat-form-field>
+                                               </div>
+                                               <div class="col-12 mb-3" id="radioline_visit" [hidden]="!radioline">
+                                                <label for="">Benefit of plan</label>
+                                                <mat-form-field class="example-full-width " appearance="outline">
+                                                   <mat-label>Enter Number Of Report</mat-label>
+                                                   <input matInput formControlName="benefit" type="number" required
+                                                     autocomplete="off">
+                                                     <mat-error
+                                                    *ngIf="addPlanform.get('benefit').hasError('pattern')">
+                                                   Radiology reports number is required
+                                                </mat-error>
+
+                                                <!-- <mat-error *ngIf="addPlanform.get('price').hasError('pattern')">
+                                                    Price is required
+                                                </mat-error> -->
+                                                  
+                                                </mat-form-field>
+                                             </div>
+                                            </div>
+                                         </div>
+                                          </div>
+                                         <div class="row">
+                                        <div class="col-md-4">
+                                            <mat-form-field class="example-full-width" appearance="outline">
+                                                <mat-label>Plan Name</mat-label>
+                                                <input matInput formControlName="plan_name" required
+                                                    autocomplete="off">
+                                                <mat-error
+                                                    *ngIf="addPlanform.get('plan_name').hasError('required')">
+                                                    Plan Name is required
+                                                </mat-error>
+                                            </mat-form-field>
+                                        </div>
+                                        <div class="col-md-4">
+                                            <mat-form-field class="example-full-width" appearance="outline">
+                                                <mat-label>Price</mat-label>
+                                                <input matInput type="number" formControlName="price" required
+                                                    autocomplete="off">
+                                                <mat-error *ngIf="addPlanform.get('price').hasError('required')">
+                                                    Price is required
+                                                </mat-error>
+                                            </mat-form-field>
+                                        </div>
+                                        <div class="col-md-4">
+                                            <mat-form-field class="example-full-width mb-3" appearance="outline">
+                                                <mat-label>Validity</mat-label>
+                                                <mat-select formControlName="validity" required>
+                                                    <mat-option [value]="'15 day'">15 Day's</mat-option>
+                                                    <mat-option [value]="'6 Month'">1 Month</mat-option>
+                                                    <mat-option [value]="'6 Month'">6 Months</mat-option>
+                                                    <mat-option [value]="'1 Year'">1 Year</mat-option>
+                                                    <mat-option [value]="'2 Year'">2 Years</mat-option>
+                                                    <mat-option [value]="'3 Year'"> 3 Years</mat-option>
+                                                    <mat-option [value]="'Lifetime'">Lifetime</mat-option>
+                                                </mat-select>
+                                                <mat-error *ngIf="addPlanform.get('validity').hasError('required')">
+                                                  Validity is required
+                                                </mat-error>
+                                            </mat-form-field>
+                                        </div>
+                                        <div class="col-12 mb-3">
+                                            <mat-label>Description</mat-label>
+                                            <ckeditor [editor]="Editor" formControlName="description" required></ckeditor>
+                                        </div>
+                                    </div>
+
+                            <div class="saveBtn mb-3">
+                                <button mat-raised-button color="primary" type="submit" [disabled]="!addPlanform.valid">Submit</button>
+                                <button mat-raised-button color="warn" class="msr-2"
+                                    [routerLink]="['/admin/price-plan']">Cancel</button>
+                            </div>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+

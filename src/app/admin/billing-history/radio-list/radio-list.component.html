@@ -1,0 +1,119 @@
+<section class="content">
+    <div class="content-block">
+       <div class="block-header">
+          <!-- breadcrumb -->
+          <app-breadcrumb [title]="'Dashboard'" [items]="['Billing History Radiology']" [active_item]="'Radiology List'"></app-breadcrumb>
+       </div>
+       <!-- Basic Examples -->
+       <div class="row clearfix">
+          <div class="col-lg-12 col-md-12 col-sm-12 col-xs-12">
+             <div class="card">
+                <div class="body">
+                   <div class="row">
+                      <div class="col-sm-12">
+                         <div class="body table-responsive">
+                            <div class="row align-items-center">
+                               <div class="col-md-6">
+                                  <mat-form-field class="example-full-width my-0" appearance="outline">
+                                     <mat-label>Search</mat-label>
+                                     <input matInput (keyup)="applyFilter($event)" >
+                                  </mat-form-field>
+                               </div>
+                               <div class="col-md-6 text-end">
+                                <!-- <ul class="header-buttons">
+                                  <li>
+                                    <button class="me-2 border-0" (click)="exporter.exportTable('xlsx', {fileName:'test', sheet: 'sheet_name'})" matTooltip="Export as xlsx"><img src="assets/images/icon/xlsx.png" alt=""></button>
+                                    <button class=" border-0" (click)="exporter.exportTable('csv')"><img src="assets/images/icon/csv.png" alt="" matTooltip="Export as csv" ></button>
+                                  </li>
+                               </ul> -->
+                              </div>
+                            </div>
+                            <table mat-table [dataSource]="dataSource3" matTableExporter #exporter="matTableExporter" class="w-100" matSort
+                            #empTbSort="matSort">
+                               <!-- No Column -->
+                               <ng-container matColumnDef="no">
+                                 <th mat-header-cell *matHeaderCellDef mat-sort-header> S.No. </th>
+                                 <td mat-cell *matCellDef="let element; let i = index;"> {{ i + 1 }}
+                                 </td>
+                               </ng-container>
+                               <!-- Image Column -->
+                               <ng-container matColumnDef="img">
+                                  <th mat-header-cell *matHeaderCellDef mat-sort-header> Image </th>
+                                  <td mat-cell *matCellDef="let element"><img width="40" class="rounded-circle" src="{{ element.imgName?imageURL+element.imgName:imageURL+'demouser.png' }}" /></td>
+                               </ng-container>
+                               <!-- First Name Column -->
+                               <ng-container matColumnDef="radiology_name">
+                                  <th mat-header-cell *matHeaderCellDef mat-sort-header> Radiology Name </th>
+                                  <td mat-cell *matCellDef="let element"> {{element.first_name}} </td>
+                               </ng-container>
+                              
+                               <!-- Mobile No. Column -->
+                               <ng-container matColumnDef="landline_no">
+                                  <th mat-header-cell *matHeaderCellDef mat-sort-header>Mobile</th>
+                                  <td mat-cell *matCellDef="let element"> {{element.mobile}}</td>
+                               </ng-container>
+                               <!-- Status Column -->
+                               <ng-container matColumnDef="status">
+                                  <th mat-header-cell *matHeaderCellDef> Status </th>
+                                  <td mat-cell *matCellDef="let element"><label class="badge col-{{element.admin_status}}">
+                                    {{element.admin_status}} 
+                                  </label></td>
+                               </ng-container>
+                               <!-- Email Column -->
+                               <ng-container matColumnDef="email">
+                                  <th mat-header-cell *matHeaderCellDef> Email </th>
+                                  <td mat-cell *matCellDef="let element"> {{element.email}} </td>
+                               </ng-container>
+  
+                              <!-- Address Column -->
+                              <!-- <ng-container matColumnDef="address">
+                                 <th mat-header-cell *matHeaderCellDef> Address </th>
+                                 <td mat-cell *matCellDef="let element"> {{element.address}} </td>
+                              </ng-container> -->
+                               <!-- Action Column -->
+  
+                                <!-- Pin Column -->
+                                <ng-container matColumnDef="pin">
+                                 <th mat-header-cell *matHeaderCellDef> Pin Code</th>
+                                 <td mat-cell *matCellDef="let element"> {{element.pin_code}} </td>
+                              </ng-container>
+
+                              <!-- paid_invoice Column -->
+                              <ng-container matColumnDef="paid_invoice">
+                                 <th mat-header-cell *matHeaderCellDef> Total Paid Invoice</th>
+                                 <td mat-cell *matCellDef="let element"> ₹ {{element.total_paid?(element.total_paid | number : '.2-2'):'-'}}</td>
+                              </ng-container>
+                              <!-- Unpaid_invoice Column -->
+                              <ng-container matColumnDef="unpaid_invoice">
+                                 <th mat-header-cell *matHeaderCellDef> Total Unpaid Invoice</th>
+                                 <td mat-cell *matCellDef="let element"> ₹ {{element.total_unpaid?element.total_unpaid:'-'}}</td>
+                              </ng-container>
+                              <!-- Document Column -->
+                              <ng-container matColumnDef="document_img">
+                                <th mat-header-cell *matHeaderCellDef mat-sort-header> Document </th>
+                                <td mat-cell *matCellDef="let element"><img width="30" class="rounded-circle" (click)="downloadMyFile()" src="{{ element.document_img }}" /></td>
+                             </ng-container>
+                               <ng-container matColumnDef="actions">
+                                  <th mat-header-cell *matHeaderCellDef> Action</th>
+                                  <td mat-cell *matCellDef="let element">
+                                    <span>
+                                        <button class="btn tblActnBtn h-auto eyeIcon me-0" matTooltip="View" [routerLink]="['/admin/billing-history/radio-paid-unpaid-list/'+element.user_id]">
+                                        <i class="material-icons">visibility</i>
+                                      </button>
+                                    </span>
+                                  </td>
+                               </ng-container>
+                               <tr mat-header-row *matHeaderRowDef="displayedColumns"></tr>
+                               <tr mat-row *matRowDef="let row; columns: displayedColumns;"></tr>
+                            </table>
+                            <mat-paginator [pageSizeOptions]="[10, 20, 25]" showFirstLastButtons>
+                           </mat-paginator>
+                         </div>
+                      </div>
+                   </div>
+                </div>
+             </div>
+          </div>
+       </div>
+    </div>
+  </section>

@@ -1,0 +1,111 @@
+<section class="content">
+    <div class="content-block">
+      <div class="block-header">
+        <!-- breadcrumb -->
+        <app-breadcrumb [title]="'Dashboard'" [items]="[]" [active_item]="'Add Permission'"></app-breadcrumb>
+      </div>
+      <div class="row clearfix symptoms">
+        <div class="col-xs-12 col-sm-12 col-md-12 col-lg-12">
+          <div class="card">
+            <div class="ngxTableHeader bg-white">
+              <ul class="header-buttons-left ms-0 mb-0 ps-3">
+                <li class="dropdown">
+                  <h2>
+                    <strong>Add Permission</strong></h2>
+                </li>
+              </ul>
+              <!-- <ul class="header-buttons">
+                <li>
+                  <button mat-raised-button color="primary" type="button" [routerLink]="['/patient/symptomslist/'+memberId]">Symptoms List</button>
+                 
+                </li>
+              </ul> -->
+            </div>
+            <form [formGroup]="symptomsForm" (submit)="onSubmit(symptomsForm.value)">
+            <div class="body pt-0">
+              <!-- <div class="float-right">
+              <button mat-raised-button  color="primary" type="submit">Save Changes</button>
+
+              </div> -->
+              
+              <div class="addSymptoms">
+                <div class="body table-responsive">
+                  <table class="table">
+                    <thead>
+                      <tr>
+                        <th>S.No.</th>
+                        <th>Permission</th>
+                        <th>Routes Name</th>
+                        <th>Action</th>
+                      </tr>
+                    </thead>
+                    <tbody>
+                      <tr>
+                        <td>1</td>
+                        <td>Patient List</td>
+                        <td>new_patient</td>
+                        <td>
+                        
+                          <mat-slide-toggle [(ngModel)]="isChecked" formControlName="patient_list"></mat-slide-toggle>
+                        </td>
+                      </tr>
+                      <tr>
+                        <td>2</td>
+                        <td>View Patient Member</td>
+                        <td>view_patient</td>
+                        <td>
+                          <mat-slide-toggle [(ngModel)]="isChecked1" formControlName="patient_detail"></mat-slide-toggle>
+                        </td>
+                      </tr>
+                      <tr>
+                        <td>3</td>
+                        <td>Laboratery List / Radiology list</td>
+                        <td>laboratory_list </td>
+                        <td>
+                          <mat-slide-toggle [(ngModel)]="isChecked2" formControlName="laboratry_list"></mat-slide-toggle>
+                        </td>
+                      </tr>
+                      <tr>
+                        <td>4</td>
+                        <td>Approve Disapprove Lab / Radio</td>
+                        <td>labradListApprove</td>
+                        <td>
+                          <mat-slide-toggle [(ngModel)]="isChecked3" formControlName="labradListApprove"></mat-slide-toggle>
+                        </td>
+                      </tr>
+                      <tr>
+                        <td>5</td>
+                        <td>Laboratory / Radiology Statics Count
+                        </td>
+                        <td>lab_statics</td>
+                        <td>
+                          <mat-slide-toggle [(ngModel)]="isChecked4" formControlName="dashboard_day_month_year_count"></mat-slide-toggle>
+                        </td>
+                      </tr>
+                      <tr>
+                        <td>6</td>
+                        <td>Laboratory / Radiology Statics  Graph </td>
+                        <td>lab_statics</td>
+                        <td>
+                          <mat-slide-toggle [(ngModel)]="isChecked5" formControlName="dashboard_chart"></mat-slide-toggle>
+                        </td>
+                      </tr>
+                      <div >
+                        <button mat-raised-button  color="primary" type="submit">Save Changes</button>
+          
+                        </div>
+                    </tbody>
+                  </table>
+                </div>
+
+              </div>
+              
+            </div>
+     
+            </form>
+          </div>
+        </div>
+      </div>
+    </div>
+</section>
+  

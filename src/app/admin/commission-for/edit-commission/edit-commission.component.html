@@ -1,0 +1,74 @@
+
+<section class="content">
+    <div class="content-block">
+       <div class="block-header">
+          <!-- breadcrumb -->
+          <app-breadcrumb [title]="'Dashboard'" [items]="[]" [active_item]="'Edit Commission'"></app-breadcrumb>
+       </div>
+       <div class="row clearfix">
+          <div class="col-xl-12 col-lg-12 col-md-6 col-sm-12">
+             <div class="card">
+                <div class="header mx-4">
+                   <h2><strong>Edit Commission</strong></h2>
+                </div>
+                <div class="body">
+                   <form class="m-4 mt-0" [formGroup]="addnotificationForm" (ngSubmit)="onSubmit()">
+                   <div class="row">
+                      <div class="col-xl-6 col-lg-6 col-md-6 col-sm-12 mb-3">
+                         <label class="example-margin font-15 fw_mid">Select Commission</label>
+                         <section class="example-section" >
+                            <mat-radio-group formControlName="commission_for" [(ngModel)]="selection" #radioGroup="matRadioGroup">
+                            <mat-radio-button class="example-margin" (click)="changediv('lab')" value="lab" [checked]="true">
+                               For {{commissionData.commission_for}}
+                            </mat-radio-button>
+                           
+                            </mat-radio-group>
+                         </section>
+                      </div>
+                      <div class="col-xl-6 col-lg-6 col-md-6 col-sm-12">
+                         <div class="row">
+                            <div class="col-12 mb-3" id="online_visit">
+                                <mat-form-field class="example-full-width " appearance="outline">
+                                  <mat-label> For {{commissionData.commission_for}}</mat-label>
+                                  <mat-select formControlName="first_name"  >
+                                     <mat-option value=""  readonly>
+                                        {{commissionData.first_name}}
+                                     </mat-option>
+                                   
+                                  </mat-select>
+                                  <!-- <mat-error *ngIf="addnotificationForm.get('first_name').hasError('required')">
+                                     Select {{commissionData.first_name}} on Doctor
+                                  </mat-error> -->
+                               </mat-form-field>
+                            </div>
+                           
+                            
+                         </div>
+                      </div>
+ 
+                      <div class="col-xl-6 col-lg-6 col-md-6 col-sm-12 mb-3">
+                         <mat-form-field class="example-full-width mb-3" appearance="outline">
+                            <mat-label>Commission Percent</mat-label>
+                            <input matInput formControlName="commission_percent" type="text"  [(ngModel)]="commissionData.commission_percent" >
+                            <mat-error *ngIf="addnotificationForm.get('commission_percent').hasError('required')">
+                               {{commission_percent}}
+                            </mat-error>
+                            <mat-icon matSuffix>percent</mat-icon>
+                         </mat-form-field>
+                      </div>
+                   
+                </div>
+                <div class="row">
+                   <div class="col-xl-12 col-lg-12 col-md-12 col-sm-12 mb-3">
+                      <button class="btn-space"  mat-raised-button
+                         color="primary" [disabled]="!addnotificationForm.valid ">Update</button>
+                      <button type="button" mat-button [routerLink]="['/admin/commission-for/commission-list']">Cancel</button>
+                   </div>
+                </div>
+                </form>
+             </div>
+          </div>
+       </div>
+    </div>
+    </div>
+ </section>

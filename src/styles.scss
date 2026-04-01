@@ -1,0 +1,814 @@
+/* You can add global styles to this file, and also import other style files */
+
+//Patient-list-View-Btn-Css
+.btn.tblActnBtn.h-auto.eyeIcon {
+    background-color: #f7d9cb;
+    line-height: 0;
+    padding: 3px 3px;
+    margin: 0px 3px;
+}
+
+.btn.tblActnBtn.h-auto.eyeIcon i {
+    color: #ff5200;
+}
+
+button.mat-tooltip-trigger.btn.tblActnBtn.h-auto.eyeIcon.checkIcon {
+    background: #00b7006e;
+}
+
+button.mat-tooltip-trigger.btn.tblActnBtn.h-auto.eyeIcon.checkIcon i {
+    color: #119211;
+}
+
+.btn.tblActnBtn.h-auto.eyeIcon.Viewicon {
+    background: #002aff47;
+}
+
+.btn.tblActnBtn.h-auto.eyeIcon.Viewicon i {
+    color: #0e4297;
+}
+
+//Admin-Profile-Css
+.media.mediaAdmin img {
+    width: 200px;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 8px;
+    margin-right: 20px;
+}
+
+.media.mediaAdmin {
+    display: flex;
+    margin-top: 0px;
+    margin-left: 10px;
+}
+
+.media-body.adminContent {
+    margin-top: 40px;
+}
+
+.media-body.adminContent h3 {
+    margin-bottom: 15px;
+    color: #333;
+    font-size: 30px;
+}
+
+.media-body.adminContent p {
+    color: #a6a6a6;
+    font-size: 18px;
+    font-weight: 500;
+}
+
+.body.profileEdit {
+    display: flex;
+    justify-content: space-between;
+    padding: 30px 20px;
+    overflow-x: hidden;
+}
+
+.editIcon {
+    background-color: #073789;
+    color: #fff;
+    padding: 13px;
+    border-radius: 50px;
+    width: 50px;
+    height: 54px;
+    box-shadow: 0px 6px 20px 2px #c0b8b8;
+    border: none;
+    display: block;
+
+}
+
+.body.changePswrd.ng-star-inserted {
+    padding: 30px 30px;
+}
+
+.text-center.saveBtn button {
+    padding: 6px 50px;
+    font-size: 22px !important;
+    background-color: #073789;
+}
+
+.tabColor {
+    font-size: 20px;
+}
+
+//Edit-Profile-Css
+.body.editBlock {
+    padding: 30px;
+}
+
+.uploadFile {
+    position: relative;
+    // left: 20.5%;
+    // top: 36.5%;
+}
+
+.uploadFile mat-icon.mat-icon.notranslate.uploadIcon.material-icons.mat-icon-no-color {
+    position: absolute;
+    margin-top: 125px;
+}
+
+.uploadIcon {
+    color: #919191;
+    font-size: 35px;
+}
+
+.avatar-upload .avatar-preview {
+    width: auto;
+    height: 270px;
+    // width: 100%;
+    // height: 100vh;
+    position: relative;
+    overflow: hidden;
+    border: 12px solid #fff;
+    box-shadow: 0 0 36px rgb(0 0 0 / 8%);
+    margin-top: -27px;
+    border: 1px dashed #ccc;
+    border-radius: 8px;
+    margin-bottom: 20px;
+    padding: 2px;
+}
+
+.avatar-edit input {
+    height: 100%;
+    width: 100%;
+    opacity: 0;
+}
+
+.avatar-upload .avatar-preview>div {
+    width: 100%;
+    height: 100%;
+    // border-radius: 100%;
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+    border-radius: 8px;
+}
+
+.text-center.saveBtn.updtBtn {
+    margin-top: 40px;
+}
+
+//Material-Tabs-Css
+.mat-ripple.mat-tab-label.mat-tab-label-active {
+    background: #dbe6ff;
+    opacity: 0.95;
+    color: #073789;
+    border-radius: 5px;
+}
+
+.mat-tab-group.mat-primary .mat-ink-bar,
+.mat-tab-nav-bar.mat-primary .mat-ink-bar {
+    background-color: transparent;
+}
+
+.saveBtn .mat-flat-button.mat-primary,
+.mat-raised-button.mat-primary,
+.mat-fab.mat-primary,
+.mat-mini-fab.mat-primary {
+    background-color: #0827c6;
+}
+
+.mat-input-element {
+    caret-color: #0827c6;
+}
+
+//add-report-btn
+.btn.tblActnBtn.addBtn.h-auto i {
+    background-color: #d4e4ff;
+    padding: 6px;
+    color: #073789;
+    border-radius: 5px;
+}
+
+.radioBtns {
+    margin: 10px 0px 10px 16px;
+}
+
+.radioBtns p {
+    font-size: 20px;
+    margin-bottom: 0px;
+    margin-left: 10px;
+}
+
+// form.ng-valid.ng-dirty.ng-touched {
+//     margin-left: -16px;
+// }
+// form.ng-untouched.ng-pristine.ng-valid {
+//     margin-left: -16px;
+// }
+.mat-radio-button.mat-accent.mat-radio-checked .mat-radio-outer-circle {
+    border-color: #073789;
+}
+
+.mat-radio-button.mat-accent .mat-radio-inner-circle,
+.mat-radio-button.mat-accent .mat-radio-ripple .mat-ripple-element:not(.mat-radio-persistent-ripple),
+.mat-radio-button.mat-accent.mat-radio-checked .mat-radio-persistent-ripple,
+.mat-radio-button.mat-accent:active .mat-radio-persistent-ripple {
+    background-color: #77a5f3;
+}
+
+.mat-form-field-appearance-outline .mat-form-field-wrapper {
+    margin: 1.25em 0 !important
+}
+
+.media.boxImg {
+    display: flex;
+    margin-left: 15px;
+    margin-bottom: 12px;
+}
+
+.media.boxImg img {
+    width: 60px;
+    height: 60px;
+    object-fit: cover;
+    border-radius: 7px;
+    box-shadow: 0px 1px 19px 2px #c3c3c3;
+}
+
+.media-body.mediaCntnt {
+    margin-top: 7px;
+    margin-left: 20px;
+}
+
+.ageText {
+    margin-right: 15px;
+}
+
+.matSelect {
+    margin: 20px 0px;
+}
+
+.saveBtn button {
+    padding: 3px 25px;
+    font-size: 15px !important;
+    background-color: #073789;
+}
+
+.card {
+    background-color: #fff;
+    box-shadow: 0 0 10px 0 rgb(183, 192, 206) !important;
+}
+
+.light {
+    background-color: rgb(221, 221, 221) !important;
+}
+
+.ngxTableHeader {
+    background-color: #c5c5c5 !important;
+}
+
+// @media screen and (max-width: 800px) {
+//     .desktop-hidden {
+//       display: initial;
+//     }
+//     .mobile-hidden {
+//       display: none;
+//     }
+// }
+// @media screen and (min-width: 800px) {
+//     .desktop-hidden {
+//       display: none;
+//     }
+//     .mobile-hidden {
+//       display: initial;
+//     }
+// }
+// ngx-datatable.my-table {
+//     height: 80vh;
+// }
+
+.ngxTableHeader {
+    min-width: auto;
+    padding: 10px 10px !important;
+}
+
+.uploadReport {
+    width: 100%;
+    height: 200px;
+    border: 1px dashed #b3b3b3;
+    border-radius: 3px;
+    box-shadow: 0px 1px 22px 1px #bfbfbf;
+}
+
+.uploadReport input {
+    width: 100%;
+    height: 100%;
+    opacity: 0;
+}
+
+.upldIcon {
+    position: absolute;
+    top: 28%;
+    left: 41%;
+    text-align: center;
+}
+
+.upldIcon .uplodico {
+    color: #123389;
+}
+
+.upldIcon p {
+    color: #123389;
+}
+
+.mat-step-header .mat-step-icon-selected,
+.mat-step-header .mat-step-icon-state-done,
+.mat-step-header .mat-step-icon-state-edit {
+    background-color: #123389;
+    color: #fff;
+}
+
+
+/*-Add-Operator-Css-09-Sep-2022-*/
+.imgSize {
+    width: 40px;
+    height: 40px;
+    object-fit: cover;
+    border-radius: 5px;
+}
+
+.tableHeader {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.formField {
+    display: inline-flex;
+    align-items: baseline;
+    box-sizing: border-box;
+    width: 100%;
+    max-width: 300px !important;
+}
+
+form.uploadImage.ng-untouched.ng-pristine.ng-valid {
+    margin-top: 18px;
+}
+
+.uploadImage input {
+    opacity: 0;
+    width: 100%;
+    height: 100%;
+}
+
+.uploadImage label {
+    border: 1px dashed #c7c7c7;
+    border-radius: 5px;
+    width: 100%;
+    padding: 65px;
+    cursor: pointer;
+}
+
+.imageBtns a{
+    margin: 0px 10px;
+}
+ 
+.submitBtn.viewImage a{
+    color: rgb(108, 108, 108) !important;
+}
+
+.submitBtn.viewImage a:hover {
+    color: #fff !important;
+}
+
+.submitBtn.viewImage:hover {
+    color: #fff !important;
+}
+
+.updtBtn button {
+    margin: 0px 10px;
+}
+
+.updtBtn.mb-3 {
+    text-align: center;
+}
+
+.saveBtn button {
+    margin: 0px 10px;
+}
+
+.saveBtn.mb-3 {
+    text-align: center;
+}
+
+.text-center.updtBtn.mb-3 button {
+    padding: 4px 18px;
+}
+
+.btnsBtn {
+    display: flex;
+}
+
+.apexcharts-toolbar {
+    display: none !important;
+}
+
+
+
+button.mat-focus-indicator.inslignt{
+    position: absolute;
+    top: 72px;
+    right: 35px;
+    height: 54px;
+  }
+  
+.serchTable{
+       margin-top: 10px;
+}
+
+.mat-tab-group {
+      margin-bottom: 48px;
+}
+  
+.leftside{
+      margin-top: 15px;
+}
+
+@media only screen and (min-width: 821px) {
+    .ngx-datatable.scroll-horz .datatable-body {
+        overflow-x: unset !important;
+    }
+
+    .ngxTableHeader .header-buttons-left input.search-field {
+        width: 100% !important;
+    }
+}
+
+@media only screen and (min-width: 768px) and (max-width:991px) {
+    .uploadFile {
+        position: absolute;
+        left: 22.5%;
+        top: 19.5%;
+    }
+
+    section.content .content-block {
+        padding: 15px !important;
+    }
+}
+
+@media only screen and (min-width: 575px) and (max-width:767px) {
+    .avatar-upload .avatar-preview {
+        width: 100%;
+    }
+
+    .uploadFile {
+        position: absolute;
+        left: 46.5%;
+        top: 20.5%;
+    }
+
+}
+
+@media only screen and (min-width: 320px) and (max-width:350px) {
+    .ngxTableHeader .header-buttons-left input.search-field {
+        width: auto;
+    }
+
+    section.content .content-block {
+        padding: 15px !important;
+    }
+
+    .ngxTableHeader {
+        padding: 10px 10px !important;
+    }
+
+    .media.mediaAdmin img {
+        width: 80px;
+        height: 80px;
+        margin-right: 15px;
+    }
+
+    .tabColor {
+        font-size: 15px;
+    }
+
+    .media-body.adminContent h3 {
+        font-size: 15px;
+    }
+
+    .media-body.adminContent p {
+        font-size: 10px;
+    }
+
+    .media-body.adminContent {
+        margin-top: 3px;
+    }
+
+    .editIcon {
+        padding: 5px;
+        width: 35px;
+        height: 35px;
+    }
+
+    .avatar-upload .avatar-preview {
+        width: 230px;
+        height: 230px;
+    }
+
+    .uploadFile {
+        position: absolute;
+        left: 44.5%;
+        top: 17.5%;
+    }
+
+    .text-center.saveBtn button {
+        padding: 6px 44px !important;
+        font-size: 16px !important;
+    }
+}
+
+@media only screen and (min-width: 280px) and (max-width: 300px) {
+    .ngxTableHeader .header-buttons-left input.search-field {
+        padding: 8px 0px 8px 45px;
+        width: 90%;
+    }
+}
+
+.mat-form-field-appearance-outline .mat-form-field-outline-thick .mat-form-field-outline-start,
+.mat-form-field-appearance-outline .mat-form-field-outline-thick .mat-form-field-outline-end,
+.mat-form-field-appearance-outline .mat-form-field-outline-thick .mat-form-field-outline-gap {
+    border-width: 1px !important;
+}
+
+@media only screen and (max-width: 767px) {
+    section.content .content-block {
+        padding: 15px;
+    }
+}
+
+button.mat-focus-indicator.inslignt{
+  position: absolute;
+  top: 72px;
+  right: 35px;
+  height: 54px;
+}
+
+.serchTable{
+     margin-top: 10px;
+}
+
+
+.mat-tab-group {
+    margin-bottom: 48px;
+  }
+
+ .leftside{
+    margin-top: 15px;
+ } 
+
+ .theme-white .sidebar .menu .list .ml-menu {
+    background-color: rgba(0, 0, 0, 0);
+    color: white;
+}
+.sidebar .menu .list li.active .menu-toggle:after, .sidebar .menu .list li.active .menu-toggle:before {
+    color: #333;
+}
+span.badge.badge-Unpaid, span.badge.badge-Pending {
+        // color: #fd7e14;
+        color: #b81010;
+        background-color: rgba(253, 126, 20, 0.15);
+        border: none;
+        padding: 5px 12px;
+        font-weight: 500;
+        line-height: 1.2;
+    }
+    span.badge.badge-Paid, span.badge.badge-Completed {
+        color: #198754;
+        background-color: rgba(25, 135, 84, 0.15);
+        border: none;
+        padding: 5px 12px;
+        font-weight: 500;
+        line-height: 1.2;
+    }
+label.badge.col-Approved, label.badge.col-Online {
+    color: #198754 !important;
+}
+label.badge.col-Cancel, label.badge.col-Cancelled, label.badge.col-Offline, label.badge.col-Disapproved {
+    color: #dc3545 !important;
+}
+label.badge.col-Pending {
+color: #ffc107 !important;
+}
+label.badge.col-Reschedule 
+{
+    color: #071aff !important;
+}
+label.badge.col-Visit {
+    color: #9700e5 !important;
+}
+label.badge.col-Completed {
+    color: #00db00;
+}
+
+.sidebar .menu .list .menu-toggle:after, .sidebar .menu .list .menu-toggle:before {
+    position: absolute;
+    top: calc(50% - 13px
+);
+    right: 17px;
+    font-size: 19px;
+    transform: scale(0);
+    transition: all 0.3s;
+    color: white;
+}
+
+// Billing History
+ 
+td.mat-cell.cdk-cell.cdk-column-transaction_id {
+    overflow: hidden;
+    white-space: nowrap;
+    text-overflow: ellipsis;
+}
+
+
+
+
+
+a.imgSizeIcon.ng-star-inserted img {
+    width: 60px;
+}
+
+.imgSizeIcon.ng-star-inserted {
+    cursor: pointer;
+}
+
+.imgSizeIcon img {
+    width: 50px;
+}
+
+
+.text-center.saveBtn button {
+    padding: 6px 44px !important;
+    font-size: 16px !important;
+}
+
+// .mat-raised-button-msr-2{
+//     background-color: gray;
+// }
+
+// button mat-raised-button-msr-2{
+//    background-color: gray;    
+// }
+
+button.mat-focus-indicator.msr-2.mat-raised-button.mat-button-base {
+    background-color: gray;
+    color: white;
+}
+
+td.mat-cell.cdk-cell.cdk-column-email.mat-column-email.ng-star-inserted {
+    padding: 0 10px;
+    }
+
+
+    td.mat-cell.cdk-cell.cdk-column-clinic_name.mat-column-clinic_name.ng-star-inserted {
+        max-width: 180px;
+        text-overflow: ellipsis;
+        overflow: hidden;
+        white-space: nowrap;
+    }
+
+    span.badge.badge-PENDING {
+        color: #fd7e14;
+    }
+    
+    span.badge.badge-Success {
+        color: #198754;
+    }
+    span.badge.badge-TXN_FAILURE {
+        color: #df3208;
+    }
+    
+    th.mat-header-cell.cdk-header-cell.cdk-column-no.mat-column-no.ng-star-inserted {
+        padding-right: 10px;
+    }
+
+
+    th.mat-header-cell.cdk-header-cell.cdk-column-s_no.mat-column-s_no.ng-star-inserted {
+        padding-right: 15px;
+    }
+
+    i.fal.fa-file-image.file-style.font-20:before {
+        content: "\f1c5";
+        font-family: 'Font Awesome 5 Free';
+        font-weight: 300;
+    }
+
+
+    td.mat-cell.cdk-cell.cdk-column-date_of_birth.mat-column-date_of_birth.ng-star-inserted {
+        text-align: center;
+    }
+
+
+    td.mat-cell.cdk-cell.cdk-column-experience.mat-column-experience.ng-star-inserted {
+        text-align: center;
+    }
+    
+    th.mat-sort-header.mat-header-cell.cdk-header-cell.ng-tns-c241-10.cdk-column-doctor_name.mat-column-doctor_name.ng-star-inserted, td.mat-cell.cdk-cell.cdk-column-doctor_name.mat-column-doctor_name.ng-star-inserted {
+        width: 180px;
+        max-width: 160px;
+        padding-right: 10px;
+    }
+
+    th.mat-header-cell.cdk-header-cell.cdk-column-no.mat-column-no.ng-star-inserted, td.mat-cell.cdk-cell.cdk-column-no.mat-column-no.ng-star-inserted, p {
+        width: 180px;
+        max-width: 160px;
+    }
+    
+    th.mat-sort-header.mat-header-cell.cdk-header-cell.ng-tns-c241-7.cdk-column-dateofBirth.mat-column-dateofBirth.ng-star-inserted, td.mat-cell.cdk-cell.cdk-column-dateofBirth.mat-column-dateofBirth.ng-star-inserted {
+        padding-left: 9px;
+    }
+
+
+    .mat-form-field-flex.ng-tns-c136-0 {
+        margin-bottom: -18px;
+    }
+
+    // .mat-sort-header-content.ng-tns-c241-2 {
+    //     margin-left: -60px;
+    // }
+
+    button.mat-focus-indicator.mat-raised-button.mat-button-base.mat-primary {
+        margin-top: 10px;
+    }
+
+    .mat-sort-header-content.ng-tns-c241-2 {
+        padding-left: 0px;
+    }
+
+
+    .mat-sort-header-content.ng-tns-c241-3 {
+        padding-left: 50px;
+    }
+
+    td.mat-cell.cdk-cell.cdk-column-payment.mat-column-payment.ng-star-inserted {
+        padding-left: 18px;
+    }
+
+    td.mat-cell.cdk-cell.cdk-column-reason.mat-column-reason.ng-star-inserted {
+        padding-left: 16px;
+    }
+
+    .mat-sort-header-content.ng-tns-c241-3 {
+        padding-left: 0px;
+    }
+
+    td.mat-cell.cdk-cell.cdk-column-order_id.mat-column-order_id.ng-star-inserted {
+        padding-left: 11px;
+    }
+
+    td.mat-cell.cdk-cell.cdk-column-payment_id.mat-column-payment_id.ng-star-inserted {
+        padding-left: 26px;
+    }
+
+    th.mat-header-cell.cdk-header-cell.cdk-column-booking_status.mat-column-booking_status.ng-star-inserted {
+        padding-left: 9px;
+    }
+
+    td.mat-cell.cdk-cell.cdk-column-booking_status.mat-column-booking_status.ng-star-inserted {
+        padding-left: 6px;
+    }
+
+    th.mat-header-cell.cdk-header-cell.cdk-column-actions.mat-column-actions.ng-star-inserted {
+        padding-left: 26px;
+    }
+    td.mat-cell.cdk-cell.cdk-column-commission_percent.mat-column-commission_percent.ng-star-inserted {
+        padding-left: 50px;
+    }
+
+    td.mat-cell.cdk-cell.cdk-column-reason_of_reschedule.mat-column-reason_of_reschedule.ng-star-inserted {
+        padding-left: 30px;
+    }
+    th.mat-header-cell.cdk-header-cell.cdk-column-email.mat-column-email.ng-star-inserted {
+        padding-left: 30px;
+    }
+
+    tns-c241-170.cdk-column-first_name.mat-column-first_name.ng-star-inserted, td.mat-cell.cdk-cell.cdk-column-first_name.mat-column-first_name.ng-star-inserted {
+        width: -2px;
+        max-width: 114px;
+        padding-right: 10px;
+    }
+
+    i.far.fa-file-alt.file-style.col-red.font-20 {
+        padding-left: 21px;
+    }
+
+    td.mat-cell.cdk-cell.cdk-column-doctor_name.mat-column-doctor_name.ng-star-inserted {
+        padding-left: 4px;
+    }
+
+    .mat-form-field-flex.ng-tns-c136-201 {
+        margin-top: 9px;
+    }
+
+    .mat-error#mat-error-0 {
+        margin-top: 14px;
+    }
+
+    h3.font-weight-bold.float-end.mb-0 {
+        color: #212529;
+    }
+
+    h5.float-end {
+        color: #212529;
+    }
